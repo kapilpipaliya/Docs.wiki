@@ -53,8 +53,8 @@ Concerning most, fairly certain it works with iterators. I haven't used them mys
 Shawn Talbert @ShawnTalbert Jun 27 22:05
 thanks guys
 
-Simon Friis Vindum @paldepind 02:47
-@rockymadden **Most is definitely great! Hareative, well, we're still working on that **
+Simon Friis Vindum @paldepind 02:47 @rockymadden 
+**Most is definitely great! Hareative, well, we're still working on that **
 
 Stefano Vozza @svozza 17:28
 ramda and streams go very well together, one of the most common operations you do with streams is map which for me were often just applying Ramda compositions
