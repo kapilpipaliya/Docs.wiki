@@ -40,9 +40,9 @@ Shawn Talbert @ShawnTalbert Jun 27 21:07
 hmm, then ramda can't be interesting to streams in general?
 
 Rocky Madden @rockymadden Jun 27 21:37
-You might check out most for that: https://github.com/cujojs/most
-Or, more generally, FRP-based solutions.
-https://github.com/funkia/hareactive too. Right, @paldepind? ;)
+**You might check out most for that: https://github.com/cujojs/most**
+**Or, more generally, FRP-based solutions.**
+**https://github.com/funkia/hareactive too.** Right, @paldepind? ;)
 
 Brad Compton @Bradcomp Jun 27 21:44
 Also, because Ramda does dispatching, it should work with user defined types (such as streams) that implement map, chain, etc. or their fantasy-land equivalents
@@ -54,7 +54,7 @@ Shawn Talbert @ShawnTalbert Jun 27 22:05
 thanks guys
 
 Simon Friis Vindum @paldepind 02:47
-@rockymadden Most is definitely great! Hareative, well, we're still working on that 
+@rockymadden **Most is definitely great! Hareative, well, we're still working on that **
 
 Stefano Vozza @svozza 17:28
 ramda and streams go very well together, one of the most common operations you do with streams is map which for me were often just applying Ramda compositions
