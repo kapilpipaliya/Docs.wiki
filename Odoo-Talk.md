@@ -12,3 +12,4 @@
 12:25 PM <Roelt> Roel Adriaans foo, indeed.. Also limit your cron workers, by default it's 2, and that's useless
 12:25 PM <foo> Roelt: 800MB database SQL file that I loaded in, I wonder how that'll play
 12:25 PM Yakulu: nice!
+journalctl -u <your odoo service> -f
