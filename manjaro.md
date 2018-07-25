@@ -1,5 +1,5 @@
 install visual studio:
-https://code.visualstudio.com/docs?start=true
+https://wiki.archlinux.org/index.php/Visual_Studio_Code
 
 install virtualbox:
 https://linuxhint.com/install-virtualbox-arch-linux/
