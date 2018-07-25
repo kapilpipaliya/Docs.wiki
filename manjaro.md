@@ -3,3 +3,7 @@ https://wiki.archlinux.org/index.php/Visual_Studio_Code
 
 install virtualbox:
 https://linuxhint.com/install-virtualbox-arch-linux/
+
+Start, Stop, Enable, Desable arch services:
+https://wiki.archlinux.org/index.php/Systemd
+`systemctl status`, `systemctl list-units`, `systemctl list-unit-files` are useful commands.
