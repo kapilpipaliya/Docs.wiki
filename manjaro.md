@@ -28,3 +28,6 @@ https://forum.kde.org/viewtopic.php?f=305&t=131421
 
 cannot type in i3 dmenu app solution:
 https://forum.manjaro.org/t/cannot-type-in-dmenu/12281
+
+How to: Block private messages on IRC
+https://forums.linuxmint.com/viewtopic.php?t=215223
