@@ -37,3 +37,6 @@ http://www.tomshardware.com/forum/255853-32-5400-hard-drive-versus-7200-performa
 command prompt different colors:
 What do the different colors mean in ls?
 https://askubuntu.com/questions/17299/what-do-the-different-colors-mean-in-ls
+
+to test postgresql:
+pg_test_fsync
