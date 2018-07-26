@@ -33,3 +33,6 @@ How to: Block private messages on IRC
 https://forums.linuxmint.com/viewtopic.php?t=215223
 I have 5400rpm hdd and its better(found model from gnome-disks utility):
 http://www.tomshardware.com/forum/255853-32-5400-hard-drive-versus-7200-performance
+
+command prompt different colors:
+What do the different colors mean in ls?
