@@ -20,3 +20,5 @@ https://wiki.archlinux.org/index.php/I3
 visual studio keyboard shortcuts:
 https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf
 
+use en_us locale only for system otherwise i3 dmenu will not work:
+https://forum.manjaro.org/t/cannot-type-in-dmenu/12281
