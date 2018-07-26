@@ -1,6 +1,9 @@
 install visual studio:
 `aur package`: https://wiki.archlinux.org/index.php/Visual_Studio_Code
 
+install postgresql:
+https://wiki.archlinux.org/index.php/PostgreSQL
+
 install virtualbox:
 https://linuxhint.com/install-virtualbox-arch-linux/
 
