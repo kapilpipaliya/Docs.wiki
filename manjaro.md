@@ -16,3 +16,7 @@ https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers
 
 install i3vim:
 https://wiki.archlinux.org/index.php/I3
+
+visual studio keyboard shortcuts:
+https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf
+
