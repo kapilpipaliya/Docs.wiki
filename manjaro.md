@@ -22,3 +22,6 @@ https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf
 
 use en_us locale only for system otherwise i3 dmenu will not work:
 https://forum.manjaro.org/t/cannot-type-in-dmenu/12281
+
+some kde application not work properly on other vm(user alternatives)
+https://forum.kde.org/viewtopic.php?f=305&t=131421
