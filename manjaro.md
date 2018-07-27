@@ -107,3 +107,7 @@ kapil___> Kapil Piapliya thanks how to use debtap?
 1:08 AM but, first, take a look at alien, i think it's much easier if you let automate it everything
 <kapil___> Kapil Piapliya i used debtap to convert .deb to *.pkg.tar.xz how to install it?
 9:02 AM <Aph3x-WL> Aph3x sudo pacman -U stupiddebpackage.tar.xz
+
+when start with typescript:
+have to add this to package.json:
+cs
