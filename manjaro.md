@@ -96,3 +96,12 @@ dont save binary data to postgresql:
 2:20 AM <RhodiumToad> Andrew it may handle it transparently, but that just means it's doing the hex encoding behind your back :-)
 2:21 AM <RhodiumToad> Andrew psycopg2 sucks at parameterization in general, because it doesn't do any and relies on string interpolation
 2:21 AM <peerce> mud e shark I'd use the file system, and if you need remote access, soemthing like webdav
+
+how to install .deb package?
+<erm3nda> kapil___, you can also pick it's content with debtap. I do think that alien does uses debtap for that.
+kapil___> Kapil Piapliya thanks how to use debtap?
+<erm3nda> 2 steps. first time run it with sudo, just as "sudo debtap". it will download a debian deboostrap pacakge and make some config. once you do that, just like any other program. "debtap mypackage.deb"
+1:08 AM the content will appear in a subfolder with the .deb package name
+1:08 AM in the regular form with it's folders for usr, etc, share, etc
+1:08 AM you can simple copy those 
+1:08 AM but, first, take a look at alien, i think it's much easier if you let automate it everything
