@@ -40,3 +40,20 @@ https://askubuntu.com/questions/17299/what-do-the-different-colors-mean-in-ls
 
 to test postgresql:
 pg_test_fsync
+
+RamDisk:
+tmpfs
+https://wiki.archlinux.org/index.php/Tmpfs
+
+emacs save command:
+https://www.gnu.org/software/emacs/manual/html_node/emacs/Save-Commands.html
+
+Speed up postgresql on home pc:
+<kapil___> Kapil Piapliya how to move postgresql data directory to `/tmp
+<peerce> mud e shark kapil___; the specifics would be OS/distribution specific, but in general, stop the pg service, mv all the files to /tmp/pgsqlXX/ or whatever, reconfigure the postgres service startup script to reference the new base directory and restart the service.
+doesn't sound like a very good idea to me, as at least on many OS's, /tmp is a tmpfs which is automatically wiped on reboots.
+<Berge> Berge Schwebs Bjørlo kapil___: Did you consider turning off synchronous_commit instead?
+Or even fsync = off
+kapil___> Kapil Piapliya Berge: how to do it
+Berge> Berge Schwebs Bjørlo kapil___: Those are settings that go in postgresql.conf
+Are you sure the slowness you're seeing is caused by slow IO?
