@@ -110,4 +110,8 @@ kapil___> Kapil Piapliya thanks how to use debtap?
 
 when start with typescript:
 have to add this to package.json:
-cs
+copied from : https://github.com/Sinewyk/webpack_leak_6929/blob/master/package.json
+issue: https://github.com/webpack/webpack/issues/6929
+https://github.com/Chatie/wechaty/issues/1435
+		"watch": "node --max_old_space_size=4096 node_modules/.bin/webpack-dev-server --hot",
+		"watch:free": "node node_modules/.bin/webpack-dev-server --hot",
