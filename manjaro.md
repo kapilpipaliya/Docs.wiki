@@ -4,6 +4,14 @@ install visual studio:
 install postgresql:
 https://wiki.archlinux.org/index.php/PostgreSQL
 
+connect postgresql from other pc:
+listen_addresses='*'  in postgresql.conf
+pg_hba.conf:
+btw, never use  host all all all trust
+probably something like  
+host all all 192.168.56.0/24 trust  or  md5
+i.e. not "all"
+
 install virtualbox:
 https://wiki.archlinux.org/index.php/VirtualBox
 https://linuxhint.com/install-virtualbox-arch-linux/
