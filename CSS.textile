@@ -1,0 +1,9 @@
+<kapil___> Kapil Piapliya any good starting point to learn css? 
+2:35 AM <kapil___> Kapil Piapliya any book available? 
+2:35 AM <innovati> inno vati kapil___ the best way I've found to learn CSS is by writing, and then reading CSS
+2:36 AM <kapil___> Kapil Piapliya innovati: thanks
+2:36 AM <innovati> inno vati you can also experiment much faster with CSS by using the developer tools in a web browser and tinkering around with the styles you see in the sidebar
+2:37 AM <kapil___> Kapil Piapliya thanks, but still any reference guide? 
+2:37 AM <innovati> inno vati there's a CSS section on the Mozilla Developer network that might have some good information: https://developer.mozilla.org/en-US/docs/Learn/CSS
+2:38 AM <innovati> inno vati and there are explanations and tutorials on https://www.smashingmagazine.com and https://css-tricks.com that also help explain individual techniques and ideas
+2:38 AM CSS is changing very fast, and much of what's been written about CSS in the past (many of the books) are outdated now. The code will still work, but old best practices may not be best practice any more
