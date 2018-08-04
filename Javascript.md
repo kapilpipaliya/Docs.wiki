@@ -30,3 +30,7 @@ Main site will be simple HTML, CSS and JS. (Semantic UI/Bulma/Bootstrap)
 
 Get Delete Errors
 http://guides.rubyonrails.org/association_basics.html#dependent
+
+<kapil___> Kapil Piapliya what is the benifit of hash router. i seen that gmail is using it
+8:40 PM <efdee> why kapil___: backward compatibility
+8:41 PM kapil___: it works with older browsers that don't support html5 api
