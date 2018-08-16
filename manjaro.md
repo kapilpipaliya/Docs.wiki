@@ -22,6 +22,8 @@ https://wiki.archlinux.org/index.php/Systemd
 
 increase listen size:
 https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers
+typescript - webpack out of memory: https://github.com/webpack/webpack/issues/2157 
+export NODE_OPTIONS=--max_old_space_size=4096
 
 install i3vim:
 https://wiki.archlinux.org/index.php/I3
