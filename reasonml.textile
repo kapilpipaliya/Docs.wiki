@@ -1,0 +1,31 @@
+
+JonathanYesterday at 6:37 PM
+@puresoul People here will answer any specific questions you might have during your process but you'll have to put in the learning and trying things out on your own (except if you're looking for professional coaching, I'm sure some people here could offer that)
+puresoulYesterday at 6:40 PM
+@Jonathan  thanks.. i will start learning reasonml soon, will ask here if i got specific question.
+￼
+JonathanYesterday at 6:42 PM
+@puresoul Be sure to check out the following resources (last one regarding graphql)
+
+https://reasonml.github.io/docs/en/what-and-why
+https://bucklescript.github.io/docs/en/installation.html
+https://reasonml.github.io/reason-react/docs/en/installation.html
+https://github.com/apollographql/reason-apollo
+￼
+It can be a bit overwhelming in the beginning, I advise you to thoroughly read through all manuals (even if you feel like you don't need certain parts) and then do a few small demo apps, that helped me a lot. 
+
+I also started out replacing my data structures first in one of my projects, that seemed to be the best place for type-safety.
+puresoulYesterday at 6:50 PM
+@Jonathan  thanks a lot. really helpful guides. do you also give me some form library that can manage very complex form. and table library like react-table?
+JonathanYesterday at 6:52 PM
+@puresoul You can find a lot of bindings in this index: https://redex.github.io/
+
+I haven't personally tried any of the form libraries, but for a table you could use my bindings to devextreme-reactive: https://redex.github.io/package/@jsiebern/bs-devextreme-reactive
+
+I'll need to update those now that I think of it ￼
+redex | Reason Package Index
+Package index for the ReasonML/BuckleScript ecosystem
+@jsiebern/bs-devextreme-reactive | redex
+Package index for the ReasonML/BuckleScript ecosystem
+puresoulYesterday at 6:53 PM
+oh thanks, i also using devextreme table.
