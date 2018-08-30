@@ -3,4 +3,8 @@ As said on the docs, the set() method is intended to be used for editing fields 
 
 set(value) is just an alias for set('value', value)
 
-Also, as said in the docs sync() is an Event Handler, it accepts a Proxy object, eventually you can pass a value instead because some custom components are doing this.
+Also, as said in the docs sync() is an Event Handler, it accepts a Proxy object, eventually you can pass a value instead because some custom components are doing this.  
+
+no observer hook.  
+because hook is loading after actions so it create one extra render.  
+ 
