@@ -34,3 +34,10 @@ http://guides.rubyonrails.org/association_basics.html#dependent
 <kapil___> Kapil Piapliya what is the benifit of hash router. i seen that gmail is using it
 8:40 PM <efdee> why kapil___: backward compatibility
 8:41 PM kapil___: it works with older browsers that don't support html5 api
+
+<spenguin> Richard Munroe kapil___: if you call a function as a method on an object like by saying `obj.getName()`, getName() will receive obj as its calling context (it'll either be ignored or the calling context will be different if you use bind/call/apply/arrow functions) but if you assign obj.getName() to a variable first and then call it, it'll get undefined as its calling context
+9:10 PM S<spenguin> Richard Munroe and using (0, _lodash2.default) here has a similar effect as assigning _lodash2.default to a variable would
+9:10 PM just without using the extra lines
+9:11 PM er, without using the extra variable to hold the value in the meantime I mean
+9:11 PM hold the reference*
+9:12 PM K<kapil___> Kapil Piapliya spenguin: thanks
